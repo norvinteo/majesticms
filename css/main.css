@@ -737,3 +737,42 @@ h1, h2, h3, h4, h5, h6 {
         height: calc(100vh - 70px);
     }
 }
+
+/* ===== CERTIFICATE SECTION ALIGNMENT ===== */
+.section-container.logo .w-layout-layout {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+
+.section-container.logo .w-layout-cell {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.section-container.logo .logo {
+    height: 60px;
+    width: auto;
+    object-fit: contain;
+}
+
+/* Responsive: Tablet */
+@media (max-width: 768px) {
+    .section-container.logo .w-layout-layout {
+        gap: 1.5rem;
+    }
+
+    .section-container.logo .logo {
+        height: 50px;
+    }
+}
+
+/* Responsive: Mobile */
+@media (max-width: 480px) {
+    .section-container.logo .logo {
+        height: 40px;
+    }
+}
